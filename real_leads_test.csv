@@ -1,0 +1,13 @@
+name,job_title,company_name,industry,location,company_size,description,email,phone,linkedin_url,funding_stage
+Rajesh Kumar,CTO,Freshworks,SaaS,"Chennai, India",1000+,"Customer engagement software suite including CRM and ITSM",rajesh.kumar@freshworks.com,+91-44-555-0101,https://linkedin.com/in/rajeshkumar,Series H
+Priya Sharma,VP of Sales,Zoho Corporation,SaaS,"Chennai, India",10000+,"Business software suite for sales, marketing, finance, and IT",priya.sharma@zoho.com,+91-44-555-0102,https://linkedin.com/in/priyasharma,Bootstrapped
+Ankit Patel,Head of Growth,Razorpay,Fintech,"Bangalore, India",1000+,"Payment gateway and financial solutions for businesses",ankit.patel@razorpay.com,+91-80-555-0103,https://linkedin.com/in/ankitpatel,Series F
+Meera Nair,Director of Product,Postman,Developer Tools,"Bangalore, India",501-1000,"API development and collaboration platform",meera.nair@postman.com,+91-80-555-0104,https://linkedin.com/in/meeranair,Series D
+Vikram Singh,CEO & Founder,Chargebee,SaaS,"Chennai, India",201-500,"Subscription billing and revenue management platform",vikram.singh@chargebee.com,+91-44-555-0105,https://linkedin.com/in/vikramsingh,Series G
+Deepa Iyer,Marketing Manager,Swiggy,FoodTech,"Bangalore, India",10000+,"Food delivery and quick commerce platform",deepa.iyer@swiggy.com,+91-80-555-0106,https://linkedin.com/in/deepaiyer,Series K
+Arjun Reddy,Head of Engineering,Zerodha,Fintech,"Bangalore, India",1000+,"Discount stock brokerage and trading platform",arjun.reddy@zerodha.com,+91-80-555-0107,https://linkedin.com/in/arjunreddy,Bootstrapped
+Kavitha Menon,VP of Partnerships,BYJU'S,EdTech,"Bangalore, India",10000+,"Online learning and educational technology platform",kavitha.menon@byjus.com,+91-80-555-0108,https://linkedin.com/in/kavithamenon,Series F
+Sanjay Gupta,Chief Revenue Officer,InMobi,AdTech,"Bangalore, India",501-1000,"Mobile advertising and marketing cloud platform",sanjay.gupta@inmobi.com,+91-80-555-0109,https://linkedin.com/in/sanjaygupta,Series D
+Nisha Agarwal,Business Development Lead,Ola Electric,Automotive,"Bangalore, India",1000+,"Electric vehicle manufacturing and mobility solutions",nisha.agarwal@olaelectric.com,+91-80-555-0110,https://linkedin.com/in/nishaagarwal,Series B
+Rohan Desai,Product Manager,Notion,SaaS,"San Francisco, CA",501-1000,"All-in-one workspace for notes, docs, and project management",rohan.desai@notion.so,+1-415-555-0111,https://linkedin.com/in/rohandesai,Series C
+Lisa Chen,Director of Sales,Stripe,Fintech,"San Francisco, CA",10000+,"Online payment processing and financial infrastructure",lisa.chen@stripe.com,+1-415-555-0112,https://linkedin.com/in/lisachen,Series I

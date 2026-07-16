@@ -1,0 +1,6 @@
+name,job_title,company_name,industry,location,company_size,description,email,phone,linkedin_url,funding_stage
+Elon Musk,CEO,Tesla,Automotive,"Austin, TX",10000+,"Electric vehicles and clean energy",elon.musk@tesla.com,+1-555-0101,https://linkedin.com/in/elonmusk,Public
+Satya Nadella,CEO,Microsoft,SaaS,"Redmond, WA",10000+,"Software services and cloud computing",satya.nadella@microsoft.com,+1-555-0102,https://linkedin.com/in/satyanadella,Public
+Sheryl Sandberg,Board Member,Meta,SaaS,"Menlo Park, CA",10000+,"Social networking and advertising",sheryl@meta.com,+1-555-0103,https://linkedin.com/in/sherylsandberg,Public
+Marc Benioff,CEO & Co-founder,Salesforce,SaaS,"San Francisco, CA",10000+,"Customer relationship management software",marc@salesforce.com,+1-555-0104,https://linkedin.com/in/marcbenioff,Public
+Stewart Butterfield,Co-founder,Slack,SaaS,"Vancouver, BC",500-1000,"Real-time messaging and collaboration tool",stewart@slack.com,+1-555-0105,https://linkedin.com/in/stewartbutterfield,Acquired

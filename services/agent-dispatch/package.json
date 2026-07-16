@@ -1,0 +1,19 @@
+{
+  "name": "@beacon/agent-dispatch",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.ts",
+  "scripts": {
+    "build": "echo 'done'",
+    "start": "ts-node index.ts",
+    "dev": "ts-node index.ts"
+  },
+  "dependencies": {
+    "@beacon/shared-types": "*",
+    "nodemailer": "^9.0.3"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}

@@ -1,0 +1,1400 @@
+{
+  "business_profiles": [
+    {
+      "id": "14ia4rqt0",
+      "created_at": "2026-07-14T11:00:22.108Z",
+      "updated_at": "2026-07-14T11:00:22.108Z",
+      "name": "the",
+      "offer_description": "gg",
+      "tone_of_voice": "professional",
+      "audience_filter": {
+        "roles": [],
+        "industries": [
+          "Logistics"
+        ]
+      }
+    }
+  ],
+  "users": [
+    {
+      "id": "d3b07384-d113-4ec5-a587-f13cf7001234",
+      "role": "owner",
+      "active_business_profile_id": "14ia4rqt0",
+      "created_at": "2026-07-14T10:59:44.747Z",
+      "updated_at": "2026-07-14T11:00:22.221Z"
+    }
+  ],
+  "leads": [
+    {
+      "id": "jfcl3x1yymrkjk0g9",
+      "business_profile_id": "14ia4rqt0",
+      "name": "Rajesh Kumar",
+      "job_title": "CTO",
+      "company_name": "Freshworks",
+      "industry": "SaaS",
+      "location": "Chennai, India",
+      "company_size": "1000+",
+      "description": "Customer engagement software suite including CRM and ITSM",
+      "email": "rajesh.kumar@freshworks.com",
+      "phone": "+91-44-555-0101",
+      "linkedin_url": "https://linkedin.com/in/rajeshkumar",
+      "funding_stage": "Series H",
+      "raw_extra": {},
+      "data_origin": "user_upload",
+      "status": "sent",
+      "scout_score": 67,
+      "lead_score": 65,
+      "model_fallback_used": true,
+      "created_at": "2026-07-14T11:01:43.113Z",
+      "updated_at": "2026-07-14T11:03:09.894Z",
+      "fit_narrative": "This lead is a strong prospect because Rajesh Kumar holds the **CTO** role at **Freshworks**, a mature **Series H** SaaS company with **5,000+ employees** and **$838.8M revenue**, indicating significant budget for enterprise technology solutions [2][7]. As the technical decision-maker at a company that has successfully scaled from a startup to a **public NASDAQ-listed firm**, Kumar is likely evaluating next-generation infrastructure or tools to maintain operational efficiency at this scale [7][8]. Although the provided LinkedIn profile lists a different \"Rajesh Kumar\" as an Enterprise Technical Consultant (not the CTO), the lead data explicitly identifies him as Freshworks' CTO, a position",
+      "priority_tier": "medium"
+    },
+    {
+      "id": "gjf6acq7dmrkjk0g9",
+      "business_profile_id": "14ia4rqt0",
+      "name": "Priya Sharma",
+      "job_title": "VP of Sales",
+      "company_name": "Zoho Corporation",
+      "industry": "SaaS",
+      "location": "Chennai, India",
+      "company_size": "10000+",
+      "description": "Business software suite for sales, marketing, finance, and IT",
+      "email": "priya.sharma@zoho.com",
+      "phone": "+91-44-555-0102",
+      "linkedin_url": "https://linkedin.com/in/priyasharma",
+      "funding_stage": "Bootstrapped",
+      "raw_extra": {},
+      "data_origin": "user_upload",
+      "status": "sent",
+      "scout_score": 73,
+      "lead_score": 80,
+      "model_fallback_used": true,
+      "created_at": "2026-07-14T11:01:43.113Z",
+      "updated_at": "2026-07-14T11:03:10.362Z",
+      "fit_narrative": "Priya Sharma is a strong prospect given her senior sales leadership role at Zoho, a large, established SaaS company with 10,000+ employees. Her authority and alignment with a sales-focused solution support the 80/100 fit score, though Zoho’s bootstrapped model and likely rigorous procurement process make this a medium-priority opportunity.",
+      "priority_tier": "medium"
+    },
+    {
+      "id": "oju5e6c5zmrkjk0g9",
+      "business_profile_id": "14ia4rqt0",
+      "name": "Ankit Patel",
+      "job_title": "Head of Growth",
+      "company_name": "Razorpay",
+      "industry": "Fintech",
+      "location": "Bangalore, India",
+      "company_size": "1000+",
+      "description": "Payment gateway and financial solutions for businesses",
+      "email": "ankit.patel@razorpay.com",
+      "phone": "+91-80-555-0103",
+      "linkedin_url": "https://linkedin.com/in/ankitpatel",
+      "funding_stage": "Series F",
+      "raw_extra": {},
+      "data_origin": "user_upload",
+      "status": "error",
+      "scout_score": 67,
+      "lead_score": 71,
+      "model_fallback_used": true,
+      "created_at": "2026-07-14T11:01:43.113Z",
+      "updated_at": "2026-07-14T11:03:10.779Z",
+      "fit_narrative": "Ankit Patel is a strong prospect because, as Razorpay's Head of Growth, he directly drives revenue for India's leading full-stack financial solutions company that recently secured $375M in Series F funding at a $7.5B valuation [1][2]. Razorpay's massive scale—serving over 8 million businesses and handling $60B in annual transactions—indicates a mature organization with significant budget capacity for growth-focused B2B solutions [5][9]. His medium priority score of 71 aligns with Razorpay's active recruitment for \"talented folks\" to build their future, suggesting the company is in an aggressive expansion phase where growth leaders are actively evaluating new tools and partnerships [1].",
+      "priority_tier": "medium"
+    },
+    {
+      "id": "5y9es3ko8mrkjk0g9",
+      "business_profile_id": "14ia4rqt0",
+      "name": "Meera Nair",
+      "job_title": "Director of Product",
+      "company_name": "Postman",
+      "industry": "Developer Tools",
+      "location": "Bangalore, India",
+      "company_size": "501-1000",
+      "description": "API development and collaboration platform",
+      "email": "meera.nair@postman.com",
+      "phone": "+91-80-555-0104",
+      "linkedin_url": "https://linkedin.com/in/meeranair",
+      "funding_stage": "Series D",
+      "raw_extra": {},
+      "data_origin": "user_upload",
+      "status": "rejected",
+      "scout_score": 56,
+      "lead_score": null,
+      "model_fallback_used": false,
+      "created_at": "2026-07-14T11:01:43.113Z",
+      "updated_at": "2026-07-14T11:02:21.157Z"
+    },
+    {
+      "id": "65whwc4rpmrkjk0g9",
+      "business_profile_id": "14ia4rqt0",
+      "name": "Vikram Singh",
+      "job_title": "CEO & Founder",
+      "company_name": "Chargebee",
+      "industry": "SaaS",
+      "location": "Chennai, India",
+      "company_size": "201-500",
+      "description": "Subscription billing and revenue management platform",
+      "email": "vikram.singh@chargebee.com",
+      "phone": "+91-44-555-0105",
+      "linkedin_url": "https://linkedin.com/in/vikramsingh",
+      "funding_stage": "Series G",
+      "raw_extra": {},
+      "data_origin": "user_upload",
+      "status": "sent",
+      "scout_score": 74,
+      "lead_score": 85,
+      "model_fallback_used": true,
+      "created_at": "2026-07-14T11:01:43.113Z",
+      "updated_at": "2026-07-14T11:03:11.207Z",
+      "fit_narrative": "Vikram Singh is a strong prospect as CEO and Founder of Chargebee, a well-funded, growth-stage SaaS company with 201–500 employees. Chargebee’s Series G status suggests significant budget and scaling needs, while his executive authority enables strategic purchasing decisions—supporting the high 85/100 fit score.",
+      "priority_tier": "high"
+    },
+    {
+      "id": "04pvhy84qmrkjk0g9",
+      "business_profile_id": "14ia4rqt0",
+      "name": "Deepa Iyer",
+      "job_title": "Marketing Manager",
+      "company_name": "Swiggy",
+      "industry": "FoodTech",
+      "location": "Bangalore, India",
+      "company_size": "10000+",
+      "description": "Food delivery and quick commerce platform",
+      "email": "deepa.iyer@swiggy.com",
+      "phone": "+91-80-555-0106",
+      "linkedin_url": "https://linkedin.com/in/deepaiyer",
+      "funding_stage": "Series K",
+      "raw_extra": {},
+      "data_origin": "user_upload",
+      "status": "rejected",
+      "scout_score": 43,
+      "lead_score": null,
+      "model_fallback_used": false,
+      "created_at": "2026-07-14T11:01:43.113Z",
+      "updated_at": "2026-07-14T11:02:33.283Z"
+    },
+    {
+      "id": "j852ne550mrkjk0g9",
+      "business_profile_id": "14ia4rqt0",
+      "name": "Arjun Reddy",
+      "job_title": "Head of Engineering",
+      "company_name": "Zerodha",
+      "industry": "Fintech",
+      "location": "Bangalore, India",
+      "company_size": "1000+",
+      "description": "Discount stock brokerage and trading platform",
+      "email": "arjun.reddy@zerodha.com",
+      "phone": "+91-80-555-0107",
+      "linkedin_url": "https://linkedin.com/in/arjunreddy",
+      "funding_stage": "Bootstrapped",
+      "raw_extra": {},
+      "data_origin": "user_upload",
+      "status": "rejected",
+      "scout_score": 58,
+      "lead_score": null,
+      "model_fallback_used": false,
+      "created_at": "2026-07-14T11:01:43.113Z",
+      "updated_at": "2026-07-14T11:02:34.416Z"
+    },
+    {
+      "id": "khvk7145fmrkjk0g9",
+      "business_profile_id": "14ia4rqt0",
+      "name": "Kavitha Menon",
+      "job_title": "VP of Partnerships",
+      "company_name": "BYJU'S",
+      "industry": "EdTech",
+      "location": "Bangalore, India",
+      "company_size": "10000+",
+      "description": "Online learning and educational technology platform",
+      "email": "kavitha.menon@byjus.com",
+      "phone": "+91-80-555-0108",
+      "linkedin_url": "https://linkedin.com/in/kavithamenon",
+      "funding_stage": "Series F",
+      "raw_extra": {},
+      "data_origin": "user_upload",
+      "status": "rejected",
+      "scout_score": 47,
+      "lead_score": null,
+      "model_fallback_used": false,
+      "created_at": "2026-07-14T11:01:43.113Z",
+      "updated_at": "2026-07-14T11:02:35.533Z"
+    },
+    {
+      "id": "2y2cndg4xmrkjk0g9",
+      "business_profile_id": "14ia4rqt0",
+      "name": "Sanjay Gupta",
+      "job_title": "Chief Revenue Officer",
+      "company_name": "InMobi",
+      "industry": "AdTech",
+      "location": "Bangalore, India",
+      "company_size": "501-1000",
+      "description": "Mobile advertising and marketing cloud platform",
+      "email": "sanjay.gupta@inmobi.com",
+      "phone": "+91-80-555-0109",
+      "linkedin_url": "https://linkedin.com/in/sanjaygupta",
+      "funding_stage": "Series D",
+      "raw_extra": {},
+      "data_origin": "user_upload",
+      "status": "rejected",
+      "scout_score": 45,
+      "lead_score": null,
+      "model_fallback_used": false,
+      "created_at": "2026-07-14T11:01:43.113Z",
+      "updated_at": "2026-07-14T11:02:36.684Z"
+    },
+    {
+      "id": "16mtmo42omrkjk0g9",
+      "business_profile_id": "14ia4rqt0",
+      "name": "Nisha Agarwal",
+      "job_title": "Business Development Lead",
+      "company_name": "Ola Electric",
+      "industry": "Automotive",
+      "location": "Bangalore, India",
+      "company_size": "1000+",
+      "description": "Electric vehicle manufacturing and mobility solutions",
+      "email": "nisha.agarwal@olaelectric.com",
+      "phone": "+91-80-555-0110",
+      "linkedin_url": "https://linkedin.com/in/nishaagarwal",
+      "funding_stage": "Series B",
+      "raw_extra": {},
+      "data_origin": "user_upload",
+      "status": "rejected",
+      "scout_score": 46,
+      "lead_score": null,
+      "model_fallback_used": false,
+      "created_at": "2026-07-14T11:01:43.113Z",
+      "updated_at": "2026-07-14T11:02:37.886Z"
+    },
+    {
+      "id": "yu38q0omumrkjk0g9",
+      "business_profile_id": "14ia4rqt0",
+      "name": "Rohan Desai",
+      "job_title": "Product Manager",
+      "company_name": "Notion",
+      "industry": "SaaS",
+      "location": "San Francisco, CA",
+      "company_size": "501-1000",
+      "description": "All-in-one workspace for notes, docs, and project management",
+      "email": "rohan.desai@notion.so",
+      "phone": "+1-415-555-0111",
+      "linkedin_url": "https://linkedin.com/in/rohandesai",
+      "funding_stage": "Series C",
+      "raw_extra": {},
+      "data_origin": "user_upload",
+      "status": "sent",
+      "scout_score": 76,
+      "lead_score": 76,
+      "model_fallback_used": true,
+      "created_at": "2026-07-14T11:01:43.113Z",
+      "updated_at": "2026-07-14T11:03:11.635Z",
+      "fit_narrative": "Rohan Desai is a strong prospect given his product decision-making role at Notion, a scaled SaaS company with 501–1,000 employees and Series C funding. His 76/100 fit score indicates solid potential, though the medium priority suggests a targeted, value-led outreach rather than immediate escalation.",
+      "priority_tier": "medium"
+    },
+    {
+      "id": "rn7wl4ss9mrkjk0g9",
+      "business_profile_id": "14ia4rqt0",
+      "name": "Lisa Chen",
+      "job_title": "Director of Sales",
+      "company_name": "Stripe",
+      "industry": "Fintech",
+      "location": "San Francisco, CA",
+      "company_size": "10000+",
+      "description": "Online payment processing and financial infrastructure",
+      "email": "lisa.chen@stripe.com",
+      "phone": "+1-415-555-0112",
+      "linkedin_url": "https://linkedin.com/in/lisachen",
+      "funding_stage": "Series I",
+      "raw_extra": {},
+      "data_origin": "user_upload",
+      "status": "sent",
+      "scout_score": 73,
+      "lead_score": 74,
+      "model_fallback_used": true,
+      "created_at": "2026-07-14T11:01:43.113Z",
+      "updated_at": "2026-07-14T11:03:12.064Z",
+      "fit_narrative": "Lisa Chen is a strong prospect given her sales leadership role at Stripe, a large, well-funded financial technology company with significant purchasing power and complex revenue needs. Her 74/100 score indicates solid fit, though the medium priority suggests outreach should be personalized around measurable sales efficiency and growth outcomes.",
+      "priority_tier": "medium"
+    }
+  ],
+  "lead_research": [
+    {
+      "id": "87vtzt7ry",
+      "lead_id": "jfcl3x1yymrkjk0g9",
+      "industry_classification": "SaaS",
+      "company_info": {},
+      "tech_stack": [],
+      "funding_info": {},
+      "hiring_activity": {},
+      "public_signals": {},
+      "created_at": "2026-07-14T11:01:47.428Z"
+    },
+    {
+      "id": "m8ck4m3mp",
+      "lead_id": "gjf6acq7dmrkjk0g9",
+      "industry_classification": "SaaS",
+      "company_info": {},
+      "tech_stack": [],
+      "funding_info": {},
+      "hiring_activity": {},
+      "public_signals": {},
+      "created_at": "2026-07-14T11:01:59.335Z"
+    },
+    {
+      "id": "owhiz790e",
+      "lead_id": "oju5e6c5zmrkjk0g9",
+      "industry_classification": "Finance",
+      "company_info": {},
+      "tech_stack": [],
+      "funding_info": {},
+      "hiring_activity": {},
+      "public_signals": {},
+      "created_at": "2026-07-14T11:02:10.372Z"
+    },
+    {
+      "id": "t0l58whwc",
+      "lead_id": "65whwc4rpmrkjk0g9",
+      "industry_classification": "SaaS",
+      "company_info": {},
+      "tech_stack": [],
+      "funding_info": {},
+      "hiring_activity": {},
+      "public_signals": {},
+      "created_at": "2026-07-14T11:02:22.237Z"
+    },
+    {
+      "id": "8hmt1h4aa",
+      "lead_id": "yu38q0omumrkjk0g9",
+      "industry_classification": "SaaS",
+      "company_info": {},
+      "tech_stack": [],
+      "funding_info": {},
+      "hiring_activity": {},
+      "public_signals": {},
+      "created_at": "2026-07-14T11:02:39.034Z"
+    },
+    {
+      "id": "62lpebixl",
+      "lead_id": "rn7wl4ss9mrkjk0g9",
+      "industry_classification": "Finance",
+      "company_info": {},
+      "tech_stack": [],
+      "funding_info": {},
+      "hiring_activity": {},
+      "public_signals": {},
+      "created_at": "2026-07-14T11:02:50.826Z"
+    }
+  ],
+  "campaigns": [
+    {
+      "id": "34k40qtf1",
+      "created_at": "2026-07-14T11:00:50.084Z",
+      "updated_at": "2026-07-14T11:00:50.084Z",
+      "business_profile_id": null,
+      "name": "hiii",
+      "sequence_steps": [
+        {
+          "step": 1,
+          "channel": "email",
+          "delay_hours": 0
+        },
+        {
+          "step": 2,
+          "channel": "linkedin",
+          "delay_hours": 24
+        }
+      ],
+      "is_active": true
+    },
+    {
+      "id": "o2pvcs0fy",
+      "created_at": "2026-07-14T11:01:20.390Z",
+      "updated_at": "2026-07-14T11:01:20.390Z",
+      "business_profile_id": "14ia4rqt0",
+      "name": "hiii",
+      "sequence_steps": [
+        {
+          "step": 1,
+          "channel": "email",
+          "delay_hours": 0
+        },
+        {
+          "step": 2,
+          "channel": "linkedin",
+          "delay_hours": 24
+        }
+      ],
+      "is_active": true
+    },
+    {
+      "id": "0602jvvpe",
+      "created_at": "2026-07-14T11:01:30.857Z",
+      "updated_at": "2026-07-14T11:01:30.857Z",
+      "business_profile_id": "14ia4rqt0",
+      "name": "thredha",
+      "sequence_steps": [
+        {
+          "step": 1,
+          "channel": "email",
+          "delay_hours": 0
+        },
+        {
+          "step": 2,
+          "channel": "linkedin",
+          "delay_hours": 24
+        }
+      ],
+      "is_active": true
+    }
+  ],
+  "messages": [
+    {
+      "id": "rsxng9lpv",
+      "created_at": "2026-07-14T11:01:58.131Z",
+      "campaign_id": "o2pvcs0fy",
+      "lead_id": "jfcl3x1yymrkjk0g9",
+      "sequence_step": 1,
+      "channel": "email",
+      "draft_content": "Subject: Scaling Freshworks’ infrastructure efficiently\n\nHi Rajesh,",
+      "approval_status": "sent",
+      "generation_mode": "llm",
+      "updated_at": "2026-07-14T11:03:09.666Z",
+      "sent_at": "2026-07-14T11:03:09.663Z"
+    },
+    {
+      "id": "pepz83hgx",
+      "created_at": "2026-07-14T11:01:58.131Z",
+      "campaign_id": "o2pvcs0fy",
+      "lead_id": "jfcl3x1yymrkjk0g9",
+      "sequence_step": 2,
+      "channel": "linkedin",
+      "draft_content": "Rajesh, following up on my previous note.",
+      "approval_status": "sent",
+      "generation_mode": "llm",
+      "updated_at": "2026-07-14T11:03:09.866Z",
+      "sent_at": "2026-07-14T11:03:09.864Z"
+    },
+    {
+      "id": "s2d7xqi0e",
+      "created_at": "2026-07-14T11:02:09.137Z",
+      "campaign_id": "o2pvcs0fy",
+      "lead_id": "gjf6acq7dmrkjk0g9",
+      "sequence_step": 1,
+      "channel": "email",
+      "draft_content": "Subject: Scaling sales efficiency for Zoho’s 10",
+      "approval_status": "sent",
+      "generation_mode": "llm",
+      "updated_at": "2026-07-14T11:03:10.090Z",
+      "sent_at": "2026-07-14T11:03:10.088Z"
+    },
+    {
+      "id": "ak1s7q373",
+      "created_at": "2026-07-14T11:02:09.137Z",
+      "campaign_id": "o2pvcs0fy",
+      "lead_id": "gjf6acq7dmrkjk0g9",
+      "sequence_step": 2,
+      "channel": "linkedin",
+      "draft_content": "Priya, following up on my previous note. \n\nManaging",
+      "approval_status": "sent",
+      "generation_mode": "llm",
+      "updated_at": "2026-07-14T11:03:10.340Z",
+      "sent_at": "2026-07-14T11:03:10.338Z"
+    },
+    {
+      "id": "6y4fugume",
+      "created_at": "2026-07-14T11:02:19.990Z",
+      "campaign_id": "o2pvcs0fy",
+      "lead_id": "oju5e6c5zmrkjk0g9",
+      "sequence_step": 1,
+      "channel": "email",
+      "draft_content": "Subject: Scaling Razorpay’s growth engine\n\nHi An",
+      "approval_status": "sent",
+      "generation_mode": "llm",
+      "updated_at": "2026-07-14T11:03:10.547Z",
+      "sent_at": "2026-07-14T11:03:10.545Z"
+    },
+    {
+      "id": "zl0udonsb",
+      "created_at": "2026-07-14T11:02:19.990Z",
+      "campaign_id": "o2pvcs0fy",
+      "lead_id": "oju5e6c5zmrkjk0g9",
+      "sequence_step": 2,
+      "channel": "linkedin",
+      "draft_content": "Hi Ankit, \n\nFollowing up on my previous message.",
+      "approval_status": "bounced",
+      "generation_mode": "llm",
+      "updated_at": "2026-07-14T11:03:10.759Z",
+      "sent_at": null
+    },
+    {
+      "id": "x7lzyldj4",
+      "created_at": "2026-07-14T11:02:32.153Z",
+      "campaign_id": "o2pvcs0fy",
+      "lead_id": "65whwc4rpmrkjk0g9",
+      "sequence_step": 1,
+      "channel": "email",
+      "draft_content": "Dear Vikram, / Hi Vikram,)\n    *   *Hook:*",
+      "approval_status": "sent",
+      "generation_mode": "llm",
+      "updated_at": "2026-07-14T11:03:10.958Z",
+      "sent_at": "2026-07-14T11:03:10.956Z"
+    },
+    {
+      "id": "2ajifpl3d",
+      "created_at": "2026-07-14T11:02:32.153Z",
+      "campaign_id": "o2pvcs0fy",
+      "lead_id": "65whwc4rpmrkjk0g9",
+      "sequence_step": 2,
+      "channel": "linkedin",
+      "draft_content": "Hi Vikram, \n\nFollowing up on my last message",
+      "approval_status": "sent",
+      "generation_mode": "llm",
+      "updated_at": "2026-07-14T11:03:11.189Z",
+      "sent_at": "2026-07-14T11:03:11.187Z"
+    },
+    {
+      "id": "056c76fsn",
+      "created_at": "2026-07-14T11:02:49.602Z",
+      "campaign_id": "o2pvcs0fy",
+      "lead_id": "yu38q0omumrkjk0g9",
+      "sequence_step": 1,
+      "channel": "email",
+      "draft_content": "Subject: Scaling product operations at Notion\n\nHi Rohan,\n\nManaging",
+      "approval_status": "sent",
+      "generation_mode": "llm",
+      "updated_at": "2026-07-14T11:03:11.401Z",
+      "sent_at": "2026-07-14T11:03:11.400Z"
+    },
+    {
+      "id": "02bh24yhn",
+      "created_at": "2026-07-14T11:02:49.602Z",
+      "campaign_id": "o2pvcs0fy",
+      "lead_id": "yu38q0omumrkjk0g9",
+      "sequence_step": 2,
+      "channel": "linkedin",
+      "draft_content": "Hi Rohan, \n\nFollowing up on my previous note",
+      "approval_status": "sent",
+      "generation_mode": "llm",
+      "updated_at": "2026-07-14T11:03:11.607Z",
+      "sent_at": "2026-07-14T11:03:11.606Z"
+    },
+    {
+      "id": "380o7zoxr",
+      "created_at": "2026-07-14T11:03:00.246Z",
+      "campaign_id": "o2pvcs0fy",
+      "lead_id": "rn7wl4ss9mrkjk0g9",
+      "sequence_step": 1,
+      "channel": "email",
+      "draft_content": "Subject: Driving sales efficiency at Stripe\n\nHi Lisa",
+      "approval_status": "sent",
+      "generation_mode": "llm",
+      "updated_at": "2026-07-14T11:03:11.807Z",
+      "sent_at": "2026-07-14T11:03:11.806Z"
+    },
+    {
+      "id": "vg7eru9by",
+      "created_at": "2026-07-14T11:03:00.246Z",
+      "campaign_id": "o2pvcs0fy",
+      "lead_id": "rn7wl4ss9mrkjk0g9",
+      "sequence_step": 2,
+      "channel": "linkedin",
+      "draft_content": "Hi Lisa, \n\nFollowing up on my previous note",
+      "approval_status": "sent",
+      "generation_mode": "llm",
+      "updated_at": "2026-07-14T11:03:12.043Z",
+      "sent_at": "2026-07-14T11:03:12.040Z"
+    }
+  ],
+  "crm_records": [
+    {
+      "id": "kziwjsrr5",
+      "created_at": "2026-07-14T11:03:09.676Z",
+      "updated_at": "2026-07-14T11:03:09.887Z",
+      "lead_id": "jfcl3x1yymrkjk0g9",
+      "crm_stage": "contacted",
+      "synced_at": "2026-07-14T11:03:09.885Z",
+      "notes": "[Dispatch Agent] Successfully sent outreach message via EMAIL.\nDetails: {\"provider\":\"SMTP\",\"messageId\":\"smtp-v9gk3tk4v@beacon-smtp.net\",\"recipientContact\":\"rajesh.kumar@freshworks.com\",\"rateLimitDelayMs\":150}\n\n[Dispatch Agent] Successfully sent outreach message via LINKEDIN.\nDetails: {\"provider\":\"LINKEDIN\",\"messageId\":\"li-msg-3lzkexcol\",\"recipientContact\":\"https://linkedin.com/in/rajeshkumar\",\"rateLimitDelayMs\":150}"
+    },
+    {
+      "id": "go4pmtzft",
+      "created_at": "2026-07-14T11:03:10.100Z",
+      "updated_at": "2026-07-14T11:03:10.356Z",
+      "lead_id": "gjf6acq7dmrkjk0g9",
+      "crm_stage": "contacted",
+      "synced_at": "2026-07-14T11:03:10.354Z",
+      "notes": "[Dispatch Agent] Successfully sent outreach message via EMAIL.\nDetails: {\"provider\":\"SMTP\",\"messageId\":\"smtp-iviafo111@beacon-smtp.net\",\"recipientContact\":\"priya.sharma@zoho.com\",\"rateLimitDelayMs\":150}\n\n[Dispatch Agent] Successfully sent outreach message via LINKEDIN.\nDetails: {\"provider\":\"LINKEDIN\",\"messageId\":\"li-msg-wi6tucof2\",\"recipientContact\":\"https://linkedin.com/in/priyasharma\",\"rateLimitDelayMs\":150}"
+    },
+    {
+      "id": "dc6m9teyt",
+      "created_at": "2026-07-14T11:03:10.555Z",
+      "updated_at": "2026-07-14T11:03:10.774Z",
+      "lead_id": "oju5e6c5zmrkjk0g9",
+      "crm_stage": "bounced",
+      "synced_at": "2026-07-14T11:03:10.772Z",
+      "notes": "[Dispatch Agent] Successfully sent outreach message via EMAIL.\nDetails: {\"provider\":\"SMTP\",\"messageId\":\"smtp-23p5c607e@beacon-smtp.net\",\"recipientContact\":\"ankit.patel@razorpay.com\",\"rateLimitDelayMs\":150}\n\n[Dispatch Agent] Outreach message via LINKEDIN bounced/failed.\nError: Delivery failed: Remote host rejected the communication"
+    },
+    {
+      "id": "87jzqruoe",
+      "created_at": "2026-07-14T11:03:10.970Z",
+      "updated_at": "2026-07-14T11:04:10.936Z",
+      "lead_id": "65whwc4rpmrkjk0g9",
+      "crm_stage": "Won",
+      "synced_at": "2026-07-14T11:04:10.878Z",
+      "notes": "[Dispatch Agent] Successfully sent outreach message via EMAIL.\nDetails: {\"provider\":\"SMTP\",\"messageId\":\"smtp-jxcw4q6yy@beacon-smtp.net\",\"recipientContact\":\"vikram.singh@chargebee.com\",\"rateLimitDelayMs\":150}\n\n[Dispatch Agent] Successfully sent outreach message via LINKEDIN.\nDetails: {\"provider\":\"LINKEDIN\",\"messageId\":\"li-msg-zy96uajft\",\"recipientContact\":\"https://linkedin.com/in/vikramsingh\",\"rateLimitDelayMs\":150}"
+    },
+    {
+      "id": "ld13bc43s",
+      "created_at": "2026-07-14T11:03:11.413Z",
+      "updated_at": "2026-07-14T11:03:11.630Z",
+      "lead_id": "yu38q0omumrkjk0g9",
+      "crm_stage": "contacted",
+      "synced_at": "2026-07-14T11:03:11.628Z",
+      "notes": "[Dispatch Agent] Successfully sent outreach message via EMAIL.\nDetails: {\"provider\":\"SMTP\",\"messageId\":\"smtp-5cp85bd75@beacon-smtp.net\",\"recipientContact\":\"rohan.desai@notion.so\",\"rateLimitDelayMs\":150}\n\n[Dispatch Agent] Successfully sent outreach message via LINKEDIN.\nDetails: {\"provider\":\"LINKEDIN\",\"messageId\":\"li-msg-fjyz3vgch\",\"recipientContact\":\"https://linkedin.com/in/rohandesai\",\"rateLimitDelayMs\":150}"
+    },
+    {
+      "id": "02x34kn10",
+      "created_at": "2026-07-14T11:03:11.824Z",
+      "updated_at": "2026-07-14T11:03:12.059Z",
+      "lead_id": "rn7wl4ss9mrkjk0g9",
+      "crm_stage": "contacted",
+      "synced_at": "2026-07-14T11:03:12.057Z",
+      "notes": "[Dispatch Agent] Successfully sent outreach message via EMAIL.\nDetails: {\"provider\":\"SMTP\",\"messageId\":\"smtp-380jxq5dh@beacon-smtp.net\",\"recipientContact\":\"lisa.chen@stripe.com\",\"rateLimitDelayMs\":150}\n\n[Dispatch Agent] Successfully sent outreach message via LINKEDIN.\nDetails: {\"provider\":\"LINKEDIN\",\"messageId\":\"li-msg-zpduzlzg8\",\"recipientContact\":\"https://linkedin.com/in/lisachen\",\"rateLimitDelayMs\":150}"
+    }
+  ],
+  "agent_logs": [
+    {
+      "id": "rn57wyk4t",
+      "created_at": "2026-07-14T11:01:46.789Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "scout",
+      "status": "success",
+      "input_payload": {
+        "leadId": "jfcl3x1yymrkjk0g9"
+      },
+      "output_payload": {
+        "scout_score": 67,
+        "status": "qualified"
+      },
+      "duration_ms": 2398
+    },
+    {
+      "id": "qozr5vx9c",
+      "created_at": "2026-07-14T11:01:47.428Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "research",
+      "status": "success",
+      "input_payload": {
+        "leadId": "jfcl3x1yymrkjk0g9"
+      },
+      "output_payload": {
+        "industry": "SaaS"
+      },
+      "duration_ms": 3037
+    },
+    {
+      "id": "oyfiaytbj",
+      "created_at": "2026-07-14T11:01:51.377Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "persona",
+      "status": "success",
+      "input_payload": {
+        "leadId": "jfcl3x1yymrkjk0g9"
+      },
+      "output_payload": {
+        "lead_score": 65,
+        "priority_tier": "medium"
+      },
+      "duration_ms": 6986
+    },
+    {
+      "id": "3bmfxqld4",
+      "created_at": "2026-07-14T11:01:58.131Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "copy",
+      "status": "success",
+      "input_payload": {
+        "leadId": "jfcl3x1yymrkjk0g9"
+      },
+      "output_payload": {
+        "messages": 2
+      },
+      "duration_ms": 13740
+    },
+    {
+      "id": "n66pcyadb",
+      "created_at": "2026-07-14T11:01:59.308Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "scout",
+      "status": "success",
+      "input_payload": {
+        "leadId": "gjf6acq7dmrkjk0g9"
+      },
+      "output_payload": {
+        "scout_score": 73,
+        "status": "qualified"
+      },
+      "duration_ms": 1126
+    },
+    {
+      "id": "e0yulgfli",
+      "created_at": "2026-07-14T11:01:59.335Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "research",
+      "status": "success",
+      "input_payload": {
+        "leadId": "gjf6acq7dmrkjk0g9"
+      },
+      "output_payload": {
+        "industry": "SaaS"
+      },
+      "duration_ms": 1153
+    },
+    {
+      "id": "vqxy3ecl6",
+      "created_at": "2026-07-14T11:02:02.979Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "persona",
+      "status": "success",
+      "input_payload": {
+        "leadId": "gjf6acq7dmrkjk0g9"
+      },
+      "output_payload": {
+        "lead_score": 80,
+        "priority_tier": "medium"
+      },
+      "duration_ms": 4797
+    },
+    {
+      "id": "agmna93l3",
+      "created_at": "2026-07-14T11:02:09.137Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "copy",
+      "status": "success",
+      "input_payload": {
+        "leadId": "gjf6acq7dmrkjk0g9"
+      },
+      "output_payload": {
+        "messages": 2
+      },
+      "duration_ms": 10955
+    },
+    {
+      "id": "75t0hdeic",
+      "created_at": "2026-07-14T11:02:10.360Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "scout",
+      "status": "success",
+      "input_payload": {
+        "leadId": "oju5e6c5zmrkjk0g9"
+      },
+      "output_payload": {
+        "scout_score": 67,
+        "status": "qualified"
+      },
+      "duration_ms": 1155
+    },
+    {
+      "id": "jwusnqbbz",
+      "created_at": "2026-07-14T11:02:10.372Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "research",
+      "status": "success",
+      "input_payload": {
+        "leadId": "oju5e6c5zmrkjk0g9"
+      },
+      "output_payload": {
+        "industry": "Finance"
+      },
+      "duration_ms": 1167
+    },
+    {
+      "id": "lb2msaxem",
+      "created_at": "2026-07-14T11:02:13.487Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "persona",
+      "status": "success",
+      "input_payload": {
+        "leadId": "oju5e6c5zmrkjk0g9"
+      },
+      "output_payload": {
+        "lead_score": 71,
+        "priority_tier": "medium"
+      },
+      "duration_ms": 4282
+    },
+    {
+      "id": "k1sv4p4md",
+      "created_at": "2026-07-14T11:02:19.990Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "copy",
+      "status": "success",
+      "input_payload": {
+        "leadId": "oju5e6c5zmrkjk0g9"
+      },
+      "output_payload": {
+        "messages": 2
+      },
+      "duration_ms": 10785
+    },
+    {
+      "id": "4cdcggcvj",
+      "created_at": "2026-07-14T11:02:21.157Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "scout",
+      "status": "success",
+      "input_payload": {
+        "leadId": "5y9es3ko8mrkjk0g9"
+      },
+      "output_payload": {
+        "scout_score": 56,
+        "status": "rejected"
+      },
+      "duration_ms": 1129
+    },
+    {
+      "id": "w8xqeibed",
+      "created_at": "2026-07-14T11:02:22.233Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "scout",
+      "status": "success",
+      "input_payload": {
+        "leadId": "65whwc4rpmrkjk0g9"
+      },
+      "output_payload": {
+        "scout_score": 74,
+        "status": "qualified"
+      },
+      "duration_ms": 1057
+    },
+    {
+      "id": "hf0rzy0dd",
+      "created_at": "2026-07-14T11:02:22.237Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "research",
+      "status": "success",
+      "input_payload": {
+        "leadId": "65whwc4rpmrkjk0g9"
+      },
+      "output_payload": {
+        "industry": "SaaS"
+      },
+      "duration_ms": 1061
+    },
+    {
+      "id": "2yt0uhveg",
+      "created_at": "2026-07-14T11:02:25.973Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "persona",
+      "status": "success",
+      "input_payload": {
+        "leadId": "65whwc4rpmrkjk0g9"
+      },
+      "output_payload": {
+        "lead_score": 85,
+        "priority_tier": "high"
+      },
+      "duration_ms": 4797
+    },
+    {
+      "id": "athk29uk9",
+      "created_at": "2026-07-14T11:02:32.153Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "copy",
+      "status": "success",
+      "input_payload": {
+        "leadId": "65whwc4rpmrkjk0g9"
+      },
+      "output_payload": {
+        "messages": 2
+      },
+      "duration_ms": 10977
+    },
+    {
+      "id": "gnmfbhueq",
+      "created_at": "2026-07-14T11:02:33.283Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "scout",
+      "status": "success",
+      "input_payload": {
+        "leadId": "04pvhy84qmrkjk0g9"
+      },
+      "output_payload": {
+        "scout_score": 43,
+        "status": "rejected"
+      },
+      "duration_ms": 1099
+    },
+    {
+      "id": "lk7uqxjuw",
+      "created_at": "2026-07-14T11:02:34.416Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "scout",
+      "status": "success",
+      "input_payload": {
+        "leadId": "j852ne550mrkjk0g9"
+      },
+      "output_payload": {
+        "scout_score": 58,
+        "status": "rejected"
+      },
+      "duration_ms": 1096
+    },
+    {
+      "id": "90qdt36ez",
+      "created_at": "2026-07-14T11:02:35.533Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "scout",
+      "status": "success",
+      "input_payload": {
+        "leadId": "khvk7145fmrkjk0g9"
+      },
+      "output_payload": {
+        "scout_score": 47,
+        "status": "rejected"
+      },
+      "duration_ms": 1082
+    },
+    {
+      "id": "9xqz222xf",
+      "created_at": "2026-07-14T11:02:36.684Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "scout",
+      "status": "success",
+      "input_payload": {
+        "leadId": "2y2cndg4xmrkjk0g9"
+      },
+      "output_payload": {
+        "scout_score": 45,
+        "status": "rejected"
+      },
+      "duration_ms": 1133
+    },
+    {
+      "id": "at4s9j1xo",
+      "created_at": "2026-07-14T11:02:37.886Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "scout",
+      "status": "success",
+      "input_payload": {
+        "leadId": "16mtmo42omrkjk0g9"
+      },
+      "output_payload": {
+        "scout_score": 46,
+        "status": "rejected"
+      },
+      "duration_ms": 1169
+    },
+    {
+      "id": "04hcrcqus",
+      "created_at": "2026-07-14T11:02:39.020Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "scout",
+      "status": "success",
+      "input_payload": {
+        "leadId": "yu38q0omumrkjk0g9"
+      },
+      "output_payload": {
+        "scout_score": 76,
+        "status": "qualified"
+      },
+      "duration_ms": 1089
+    },
+    {
+      "id": "g83f1tj58",
+      "created_at": "2026-07-14T11:02:39.034Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "research",
+      "status": "success",
+      "input_payload": {
+        "leadId": "yu38q0omumrkjk0g9"
+      },
+      "output_payload": {
+        "industry": "SaaS"
+      },
+      "duration_ms": 1103
+    },
+    {
+      "id": "chsg38cep",
+      "created_at": "2026-07-14T11:02:43.492Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "persona",
+      "status": "success",
+      "input_payload": {
+        "leadId": "yu38q0omumrkjk0g9"
+      },
+      "output_payload": {
+        "lead_score": 76,
+        "priority_tier": "medium"
+      },
+      "duration_ms": 5561
+    },
+    {
+      "id": "eoe791t5k",
+      "created_at": "2026-07-14T11:02:49.602Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "copy",
+      "status": "success",
+      "input_payload": {
+        "leadId": "yu38q0omumrkjk0g9"
+      },
+      "output_payload": {
+        "messages": 2
+      },
+      "duration_ms": 11671
+    },
+    {
+      "id": "249irb4yc",
+      "created_at": "2026-07-14T11:02:50.822Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "scout",
+      "status": "success",
+      "input_payload": {
+        "leadId": "rn7wl4ss9mrkjk0g9"
+      },
+      "output_payload": {
+        "scout_score": 73,
+        "status": "qualified"
+      },
+      "duration_ms": 1157
+    },
+    {
+      "id": "239k1ubnd",
+      "created_at": "2026-07-14T11:02:50.826Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "research",
+      "status": "success",
+      "input_payload": {
+        "leadId": "rn7wl4ss9mrkjk0g9"
+      },
+      "output_payload": {
+        "industry": "Finance"
+      },
+      "duration_ms": 1161
+    },
+    {
+      "id": "78wsljo67",
+      "created_at": "2026-07-14T11:02:54.086Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "persona",
+      "status": "success",
+      "input_payload": {
+        "leadId": "rn7wl4ss9mrkjk0g9"
+      },
+      "output_payload": {
+        "lead_score": 74,
+        "priority_tier": "medium"
+      },
+      "duration_ms": 4421
+    },
+    {
+      "id": "jezkdskw5",
+      "created_at": "2026-07-14T11:03:00.246Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "copy",
+      "status": "success",
+      "input_payload": {
+        "leadId": "rn7wl4ss9mrkjk0g9"
+      },
+      "output_payload": {
+        "messages": 2
+      },
+      "duration_ms": 10581
+    },
+    {
+      "id": "nnzvyo1kq",
+      "created_at": "2026-07-14T11:03:09.670Z",
+      "updated_at": "2026-07-14T11:03:09.670Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "dispatch",
+      "status": "success",
+      "input_payload": {
+        "messageId": "rsxng9lpv",
+        "leadId": "jfcl3x1yymrkjk0g9"
+      },
+      "output_payload": {
+        "status": "sent",
+        "errorMessage": null
+      },
+      "duration_ms": 6
+    },
+    {
+      "id": "4cffp25lm",
+      "created_at": "2026-07-14T11:03:09.869Z",
+      "updated_at": "2026-07-14T11:03:09.869Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "dispatch",
+      "status": "success",
+      "input_payload": {
+        "messageId": "pepz83hgx",
+        "leadId": "jfcl3x1yymrkjk0g9"
+      },
+      "output_payload": {
+        "status": "sent",
+        "errorMessage": null
+      },
+      "duration_ms": 4
+    },
+    {
+      "id": "yri36ob1x",
+      "created_at": "2026-07-14T11:03:10.095Z",
+      "updated_at": "2026-07-14T11:03:10.095Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "dispatch",
+      "status": "success",
+      "input_payload": {
+        "messageId": "s2d7xqi0e",
+        "leadId": "gjf6acq7dmrkjk0g9"
+      },
+      "output_payload": {
+        "status": "sent",
+        "errorMessage": null
+      },
+      "duration_ms": 2
+    },
+    {
+      "id": "253eooix4",
+      "created_at": "2026-07-14T11:03:10.344Z",
+      "updated_at": "2026-07-14T11:03:10.344Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "dispatch",
+      "status": "success",
+      "input_payload": {
+        "messageId": "ak1s7q373",
+        "leadId": "gjf6acq7dmrkjk0g9"
+      },
+      "output_payload": {
+        "status": "sent",
+        "errorMessage": null
+      },
+      "duration_ms": 4
+    },
+    {
+      "id": "k43z8cgcg",
+      "created_at": "2026-07-14T11:03:10.550Z",
+      "updated_at": "2026-07-14T11:03:10.550Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "dispatch",
+      "status": "success",
+      "input_payload": {
+        "messageId": "6y4fugume",
+        "leadId": "oju5e6c5zmrkjk0g9"
+      },
+      "output_payload": {
+        "status": "sent",
+        "errorMessage": null
+      },
+      "duration_ms": 4
+    },
+    {
+      "id": "0jtmu4gs5",
+      "created_at": "2026-07-14T11:03:10.762Z",
+      "updated_at": "2026-07-14T11:03:10.762Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "dispatch",
+      "status": "error",
+      "input_payload": {
+        "messageId": "zl0udonsb",
+        "leadId": "oju5e6c5zmrkjk0g9"
+      },
+      "output_payload": {
+        "status": "bounced",
+        "errorMessage": "Delivery failed: Remote host rejected the communication"
+      },
+      "duration_ms": 3,
+      "error_message": "Delivery failed: Remote host rejected the communication"
+    },
+    {
+      "id": "66a2woszc",
+      "created_at": "2026-07-14T11:03:10.962Z",
+      "updated_at": "2026-07-14T11:03:10.962Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "dispatch",
+      "status": "success",
+      "input_payload": {
+        "messageId": "x7lzyldj4",
+        "leadId": "65whwc4rpmrkjk0g9"
+      },
+      "output_payload": {
+        "status": "sent",
+        "errorMessage": null
+      },
+      "duration_ms": 2
+    },
+    {
+      "id": "zr9qpl9uj",
+      "created_at": "2026-07-14T11:03:11.192Z",
+      "updated_at": "2026-07-14T11:03:11.192Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "dispatch",
+      "status": "success",
+      "input_payload": {
+        "messageId": "2ajifpl3d",
+        "leadId": "65whwc4rpmrkjk0g9"
+      },
+      "output_payload": {
+        "status": "sent",
+        "errorMessage": null
+      },
+      "duration_ms": 4
+    },
+    {
+      "id": "orucjukuc",
+      "created_at": "2026-07-14T11:03:11.405Z",
+      "updated_at": "2026-07-14T11:03:11.405Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "dispatch",
+      "status": "success",
+      "input_payload": {
+        "messageId": "056c76fsn",
+        "leadId": "yu38q0omumrkjk0g9"
+      },
+      "output_payload": {
+        "status": "sent",
+        "errorMessage": null
+      },
+      "duration_ms": 4
+    },
+    {
+      "id": "az8uy7jl9",
+      "created_at": "2026-07-14T11:03:11.612Z",
+      "updated_at": "2026-07-14T11:03:11.612Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "dispatch",
+      "status": "success",
+      "input_payload": {
+        "messageId": "02bh24yhn",
+        "leadId": "yu38q0omumrkjk0g9"
+      },
+      "output_payload": {
+        "status": "sent",
+        "errorMessage": null
+      },
+      "duration_ms": 3
+    },
+    {
+      "id": "cq5rpol1o",
+      "created_at": "2026-07-14T11:03:11.811Z",
+      "updated_at": "2026-07-14T11:03:11.811Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "dispatch",
+      "status": "success",
+      "input_payload": {
+        "messageId": "380o7zoxr",
+        "leadId": "rn7wl4ss9mrkjk0g9"
+      },
+      "output_payload": {
+        "status": "sent",
+        "errorMessage": null
+      },
+      "duration_ms": 4
+    },
+    {
+      "id": "ff1e31qsd",
+      "created_at": "2026-07-14T11:03:12.047Z",
+      "updated_at": "2026-07-14T11:03:12.047Z",
+      "business_profile_id": "14ia4rqt0",
+      "agent_type": "dispatch",
+      "status": "success",
+      "input_payload": {
+        "messageId": "vg7eru9by",
+        "leadId": "rn7wl4ss9mrkjk0g9"
+      },
+      "output_payload": {
+        "status": "sent",
+        "errorMessage": null
+      },
+      "duration_ms": 9
+    }
+  ],
+  "optimization_reports": [
+    {
+      "id": "d9dgbwsco",
+      "created_at": "2026-07-14T11:04:20.051Z",
+      "updated_at": "2026-07-14T11:04:20.051Z",
+      "business_profile_id": "14ia4rqt0",
+      "report_data": {
+        "hot_leads": [],
+        "warm_leads": [],
+        "cold_leads": [
+          {
+            "id": "jfcl3x1yymrkjk0g9",
+            "name": "Rajesh Kumar",
+            "company_name": "Freshworks",
+            "reason": "No engagement detected (0 opens, 0 clicks)"
+          },
+          {
+            "id": "gjf6acq7dmrkjk0g9",
+            "name": "Priya Sharma",
+            "company_name": "Zoho Corporation",
+            "reason": "No engagement detected (0 opens, 0 clicks)"
+          },
+          {
+            "id": "oju5e6c5zmrkjk0g9",
+            "name": "Ankit Patel",
+            "company_name": "Razorpay",
+            "reason": "No engagement detected (0 opens, 0 clicks)"
+          },
+          {
+            "id": "5y9es3ko8mrkjk0g9",
+            "name": "Meera Nair",
+            "company_name": "Postman",
+            "reason": "No engagement detected (0 opens, 0 clicks)"
+          },
+          {
+            "id": "65whwc4rpmrkjk0g9",
+            "name": "Vikram Singh",
+            "company_name": "Chargebee",
+            "reason": "No engagement detected (0 opens, 0 clicks)"
+          },
+          {
+            "id": "04pvhy84qmrkjk0g9",
+            "name": "Deepa Iyer",
+            "company_name": "Swiggy",
+            "reason": "No engagement detected (0 opens, 0 clicks)"
+          },
+          {
+            "id": "j852ne550mrkjk0g9",
+            "name": "Arjun Reddy",
+            "company_name": "Zerodha",
+            "reason": "No engagement detected (0 opens, 0 clicks)"
+          },
+          {
+            "id": "khvk7145fmrkjk0g9",
+            "name": "Kavitha Menon",
+            "company_name": "BYJU'S",
+            "reason": "No engagement detected (0 opens, 0 clicks)"
+          },
+          {
+            "id": "2y2cndg4xmrkjk0g9",
+            "name": "Sanjay Gupta",
+            "company_name": "InMobi",
+            "reason": "No engagement detected (0 opens, 0 clicks)"
+          },
+          {
+            "id": "16mtmo42omrkjk0g9",
+            "name": "Nisha Agarwal",
+            "company_name": "Ola Electric",
+            "reason": "No engagement detected (0 opens, 0 clicks)"
+          },
+          {
+            "id": "yu38q0omumrkjk0g9",
+            "name": "Rohan Desai",
+            "company_name": "Notion",
+            "reason": "No engagement detected (0 opens, 0 clicks)"
+          },
+          {
+            "id": "rn7wl4ss9mrkjk0g9",
+            "name": "Lisa Chen",
+            "company_name": "Stripe",
+            "reason": "No engagement detected (0 opens, 0 clicks)"
+          }
+        ],
+        "insights": [
+          "Engagement funnel summary: Hot: 0 (0%), Warm: 0 (0%), Cold: 12 (100%) out of 12 contacted prospects."
+        ],
+        "suggestions": [
+          "[WEIGHT ADJUSTMENTS SUPPRESSED] Sample size too small (12 leads contacted, threshold is 30). Scoring weight adjustments are disabled to prevent overfitting to noise.",
+          "Suggest setting up a copywriting A/B test comparing professional tone vs casual tone in campaign sequence step 1, as casual tone showed positive indicators in matching cohorts.",
+          "Suggest adding a case study specific to the prospects' industry segment in followup sequences to increase link click-through rates."
+        ]
+      }
+    }
+  ]
+}

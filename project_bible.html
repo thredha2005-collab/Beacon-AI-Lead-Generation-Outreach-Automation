@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beacon AI Platform - The Complete Technical & Business Bible</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap');
+    
+    :root {
+      --bg: #0b0f19;
+      --card-bg: #111827;
+      --border: #1f2937;
+      --text: #f3f4f6;
+      --text-muted: #9ca3af;
+      --primary: #10b981;
+      --primary-hover: #059669;
+      --accent: #6366f1;
+      --code-bg: #1e293b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 3rem 1.5rem;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 4rem;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+    }
+
+    header {
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 3rem;
+      margin-bottom: 3.5rem;
+    }
+
+    h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: #ffffff;
+      margin-bottom: 0.75rem;
+      line-height: 1.1;
+    }
+
+    h1 span {
+      color: var(--primary);
+    }
+
+    .subtitle {
+      font-size: 1.25rem;
+      color: var(--text-muted);
+      font-weight: 400;
+      margin-bottom: 1.5rem;
+    }
+
+    .meta-badge {
+      display: inline-block;
+      padding: 0.5rem 1.25rem;
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      border-radius: 999px;
+      font-size: 0.85rem;
+      color: var(--primary);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    /* Table of Contents */
+    .toc {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      margin-bottom: 3.5rem;
+    }
+    
+    .toc-title {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .toc ul {
+      list-style-type: none;
+      padding-left: 0;
+    }
+
+    .toc li {
+      margin-bottom: 0.5rem;
+    }
+
+    .toc a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+
+    .toc a:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: #ffffff;
+      margin-top: 3.5rem;
+      margin-bottom: 1.5rem;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 0.5rem;
+      letter-spacing: -0.02em;
+    }
+
+    h3 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-top: 2rem;
+      margin-bottom: 1rem;
+      color: var(--accent);
+    }
+
+    p {
+      color: var(--text-muted);
+      margin-bottom: 1.5rem;
+      font-size: 1.05rem;
+    }
+
+    ul, ol {
+      margin-bottom: 1.5rem;
+      padding-left: 2rem;
+      color: var(--text-muted);
+    }
+
+    li {
+      margin-bottom: 0.5rem;
+    }
+
+    strong {
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    /* Code blocks */
+    pre {
+      background-color: var(--code-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.5rem;
+      overflow-x: auto;
+      margin-bottom: 1.5rem;
+    }
+
+    code {
+      font-family: 'Fira Code', monospace;
+      font-size: 0.9rem;
+      color: #38bdf8;
+    }
+
+    p code {
+      background: var(--code-bg);
+      padding: 0.2rem 0.4rem;
+      border-radius: 4px;
+      color: #38bdf8;
+    }
+
+    /* Tables */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 2rem 0;
+      font-size: 0.95rem;
+    }
+
+    th, td {
+      padding: 1rem;
+      text-align: left;
+      border: 1px solid var(--border);
+    }
+
+    th {
+      background-color: rgba(255, 255, 255, 0.03);
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    td {
+      color: var(--text-muted);
+    }
+
+    .agent-box {
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--primary);
+      background: rgba(255, 255, 255, 0.01);
+      border-radius: 8px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .agent-box.accent-border {
+      border-left-color: var(--accent);
+    }
+
+    .agent-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1rem;
+    }
+
+    .agent-name {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .agent-tag {
+      font-size: 0.75rem;
+      background: rgba(99, 102, 241, 0.1);
+      border: 1px solid rgba(99, 102, 241, 0.2);
+      color: var(--accent);
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .agent-box.accent-border .agent-tag {
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid rgba(16, 185, 129, 0.2);
+      color: var(--primary);
+    }
+
+    /* Print styling */
+    @media print {
+      body {
+        background-color: #ffffff;
+        color: #111827;
+        padding: 0;
+      }
+      .container {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+        background: #ffffff;
+        max-width: 100%;
+      }
+      h1, h2, h3, h4, strong {
+        color: #111827 !important;
+      }
+      h1 span {
+        color: #059669 !important;
+      }
+      h2 {
+        border-left-color: #059669 !important;
+        border-bottom-color: #e5e7eb !important;
+      }
+      h3 {
+        color: #4f46e5 !important;
+      }
+      p, td, li, .subtitle {
+        color: #374151 !important;
+      }
+      pre {
+        background: #f9fafb !important;
+        border-color: #e5e7eb !important;
+      }
+      code {
+        color: #1d4ed8 !important;
+      }
+      .agent-box {
+        background: #ffffff !important;
+        border-color: #e5e7eb !important;
+      }
+      .toc, .instruction-box {
+        display: none !important; /* Hide on print */
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>Beacon AI Platform: <span>The Complete Bible</span></h1>
+      <div class="subtitle">An Exhaustive Technical Architecture, Database Reference, and Business Guide</div>
+      <div class="meta-badge">Technical & Business Guide - 2026 Edition</div>
+    </header>
+
+    <div class="toc">
+      <div class="toc-title">Table of Contents</div>
+      <ul>
+        <li><a href="#intro">1. Business Philosophy & Scope</a></li>
+        <li><a href="#core-features">2. Product Core Features</a></li>
+        <li><a href="#database-schema">3. Database Schema & Data Models</a></li>
+        <li><a href="#agent-orchestrator">4. The Agent Pipeline & Orchestrator</a></li>
+        <li><a href="#agent-breakdown">5. Detailed Agent Architecture</a></li>
+        <li><a href="#walkthrough">6. Walkthrough Example: Lisa Chen (Stripe)</a></li>
+        <li><a href="#codebase-map">7. Codebase Map & Key Files</a></li>
+        <li><a href="#troubleshooting">8. Bug Fixes & Architecture Guardrails</a></li>
+      </ul>
+    </div>
+
+    <!-- SECTION 1 -->
+    <h2 id="intro">1. Business Philosophy & Scope</h2>
+    <p>In B2B (Business-to-Business) marketing, outreach refers to contacting prospective decision-makers at other companies to pitch a product or service. Typically, companies build contact lists and send automated "sequence" campaigns via email, LinkedIn, or phone. However, traditional B2B outbound is facing a severe crisis of declining response rates. This is due to two factors:</p>
+    <ol>
+      <li><strong>Generic Templates (Spam)</strong>: Sales representatives use static template scripts where they only swap variables like <code>{First Name}</code> and <code>{Company}</code>. Because thousands of companies use the same templates, prospects instantly filter them out.</li>
+      <li><strong>Manual Research Inefficiencies</strong>: For a representative to write a truly personalized email, they must spend 20-30 minutes researching the prospect's company funding, news, and strategy. Because this does not scale, companies choose generic quantity over high-quality personalization.</li>
+    </ol>
+    <p><strong>The Beacon Solution:</strong> Beacon is a multi-agent AI system designed to achieve human-level deep research and personalized writing at machine scale. It divides the complex marketing pipeline into cooperative, micro-specialized AI services that execute in series. This ensures that every prospect receives an outreach sequence tailored uniquely to their company stage, role, and industry, with no human overhead.</p>
+
+    <!-- SECTION 2 -->
+    <h2 id="core-features">2. Product Core Features</h2>
+    <ul>
+      <li><strong>Multi-Profile Workspaces</strong>: Allows agency users to toggle between different client profiles (e.g., THREDHA, MARLION, or THE). Each profile has isolated settings (Tone of Voice, Company Offer, target audience definitions, and campaigns).</li>
+      <li><strong>Campaign Sequence Studio</strong>: Enables developers/marketers to define multi-channel campaign cadences (e.g., Step 1: Email, Step 2: LinkedIn, spaced out by custom hourly delays).</li>
+      <li><strong>Smart CSV/JSON Import</strong>: Features a header mapping algorithm that supports variations in spelling and syntax, importing leads into the system under a standard schema.</li>
+      <li><strong>Real-time Pipeline Tracking</strong>: A progress visualizer displaying leads moving from <code>NEW</code> to <code>QUALIFIED</code>, <code>RESEARCHED</code>, <code>RANKED</code>, and <code>DRAFTED</code> in real-time.</li>
+      <li><strong>Human-in-the-loop Approval Board</strong>: A central dashboard to review, edit, tweak, or reject AI-generated copy drafts before they are sent.</li>
+      <li><strong>Kanban CRM Pipeline</strong>: A stage-based view (Contacted, Replied, Qualified, Proposal, Won) loaded with conversation logs, estimated deal values, and notes.</li>
+      <li><strong>Close-Loop Optimizer</strong>: An analytics engine that evaluates sentiments of replies and suggests scoring adjustments to focus on higher-converting cohorts.</li>
+    </ul>
+
+    <!-- SECTION 3 -->
+    <h2 id="database-schema">3. Database Schema & Data Models</h2>
+    <p>Beacon uses an offline local file-based database model (`supabase-db-mock.json`) simulating a relational database. Below are the key tables and schemas:</p>
+
+    <h3>Table: <code>business_profiles</code></h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Field Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>id</code></td>
+          <td>string (UUID)</td>
+          <td>Primary key for the profile workspace.</td>
+        </tr>
+        <tr>
+          <td><code>name</code></td>
+          <td>string</td>
+          <td>Company name (e.g., "Marlion Solutions").</td>
+        </tr>
+        <tr>
+          <td><code>offer_description</code></td>
+          <td>string</td>
+          <td>Detailed copy describing what you sell (injected into LLM prompt).</td>
+        </tr>
+        <tr>
+          <td><code>tone_of_voice</code></td>
+          <td>string</td>
+          <td>Communication tone: "Professional", "Casual", or "Empathetic".</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>Table: <code>leads</code></h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Field Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>id</code></td>
+          <td>string</td>
+          <td>Primary key for the lead.</td>
+        </tr>
+        <tr>
+          <td><code>business_profile_id</code></td>
+          <td>string (FK)</td>
+          <td>Links the lead to a specific workspace.</td>
+        </tr>
+        <tr>
+          <td><code>name</code></td>
+          <td>string</td>
+          <td>Full name of the prospect.</td>
+        </tr>
+        <tr>
+          <td><code>email</code></td>
+          <td>string</td>
+          <td>Email address (validated for format).</td>
+        </tr>
+        <tr>
+          <td><code>linkedin_url</code></td>
+          <td>string</td>
+          <td>LinkedIn profile URL.</td>
+        </tr>
+        <tr>
+          <td><code>job_title</code></td>
+          <td>string</td>
+          <td>Job title (e.g., "VP of Sales").</td>
+        </tr>
+        <tr>
+          <td><code>company_name</code></td>
+          <td>string</td>
+          <td>Name of their company (e.g., "Stripe").</td>
+        </tr>
+        <tr>
+          <td><code>company_size</code></td>
+          <td>string</td>
+          <td>Employee range (e.g., "501-1000").</td>
+        </tr>
+        <tr>
+          <td><code>funding_stage</code></td>
+          <td>string</td>
+          <td>Funding round (e.g., "Series B").</td>
+        </tr>
+        <tr>
+          <td><code>status</code></td>
+          <td>string</td>
+          <td>Current pipeline stage: <code>new</code> | <code>qualified</code> | <code>rejected</code> | <code>researched</code> | <code>ranked</code> | <code>drafted</code> | <code>approved</code> | <code>sent</code> | <code>error</code>.</td>
+        </tr>
+        <tr>
+          <td><code>scout_score</code></td>
+          <td>number</td>
+          <td>Fuzzy semantic matching score (0-100) generated by Scout Agent.</td>
+        </tr>
+        <tr>
+          <td><code>lead_score</code></td>
+          <td>number</td>
+          <td>Weighted persona score (0-100) generated by Persona Agent.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>Table: <code>messages</code></h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Field Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>id</code></td>
+          <td>string</td>
+          <td>Primary key.</td>
+        </tr>
+        <tr>
+          <td><code>lead_id</code></td>
+          <td>string (FK)</td>
+          <td>Link to the lead.</td>
+        </tr>
+        <tr>
+          <td><code>campaign_id</code></td>
+          <td>string (FK)</td>
+          <td>Link to the campaign.</td>
+        </tr>
+        <tr>
+          <td><code>sequence_step</code></td>
+          <td>number</td>
+          <td>The step index (e.g., 1, 2).</td>
+        </tr>
+        <tr>
+          <td><code>channel</code></td>
+          <td>string</td>
+          <td>Outreach channel: <code>email</code> | <code>linkedin</code> | <code>whatsapp</code>.</td>
+        </tr>
+        <tr>
+          <td><code>draft_content</code></td>
+          <td>string</td>
+          <td>The AI-generated outreach copy.</td>
+        </tr>
+        <tr>
+          <td><code>approval_status</code></td>
+          <td>string</td>
+          <td>Approval state: <code>pending</code> | <code>approved</code> | <code>rejected</code> | <code>queued</code> | <code>sent</code> | <code>failed</code>.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- SECTION 4 -->
+    <h2 id="agent-orchestrator">4. The Agent Pipeline & Orchestrator</h2>
+    <p>The entire sequence is coordinated by the **Orchestration API** located in <code>apps/web/app/api/orchestrate-lead/route.ts</code>. It is a stateless orchestration handler that performs step-by-step state machine transitions on a lead:</p>
+    <pre><code>Lead ID Received
+  │
+  ├─► [Scout Agent] checks fit description
+  │     scout_score &lt; 55  ──► SET status = 'rejected' ──► STOP
+  │     scout_score &ge; 55  ──► SET status = 'qualified'
+  │
+  ├─► [Research Agent] determines industry classification
+  │     SET status = 'researched'
+  │
+  ├─► [Persona Agent] calculates score + generates fit narrative
+  │     SET status = 'ranked'
+  │
+  └─► [Copy Agent] builds prompt + calls LLM to generate email drafts
+        SET status = 'drafted' ──► FINISH</code></pre>
+    <p>By enforcing sequential processing (running each step in an awaited loop rather than concurrently), the database file writes remain isolated and synchronized, preventing write collisions on disk.</p>
+
+    <!-- SECTION 5 -->
+    <h2 id="agent-breakdown">5. Detailed Agent Architecture</h2>
+
+    <div class="agent-box">
+      <div class="agent-header">
+        <span class="agent-name">1. Scout Agent</span>
+        <span class="agent-tag">Vector Math</span>
+      </div>
+      <p>The Scout Agent measures how similar the lead is to the target audience. It handles this in two ways:</p>
+      <ol>
+        <li><strong>API Mode</strong>: Sends the lead and campaign audience description to a semantic similarity endpoint.</li>
+        <li><strong>Fallback Local Mode</strong>: Leverages the local browser/server transformer engine <code>@xenova/transformers</code>. It computes the dense mathematical vector embeddings of the target audience string and the lead's company size/role, then runs a <strong>Cosine Similarity</strong> calculation:</li>
+      </ol>
+      <pre><code>Similarity = (A • B) / (||A|| ||B||)</code></pre>
+      <p>If the result is <code>&ge; 55</code>, the lead is qualified. This ensures only high-relevance leads pass, saving token costs on downstream LLM calls.</p>
+    </div>
+
+    <div class="agent-box accent-border">
+      <div class="agent-header">
+        <span class="agent-name">2. Research Agent</span>
+        <span class="agent-tag">Classification</span>
+      </div>
+      <p>The Research Agent aggregates details about the company's business model. It runs zero-shot classification to map the company to segments like "Fintech", "SaaS", "Edtech", or "Developer Tools" using keyword matches and NLP categorization.</p>
+    </div>
+
+    <div class="agent-box">
+      <div class="agent-header">
+        <span class="agent-name">3. Persona Agent</span>
+        <span class="agent-tag">OpenRouter LLM</span>
+      </div>
+      <p>The Persona Agent rates the lead fit score using three dimensions:</p>
+      <ul>
+        <li><strong>Role Fit (40%)</strong>: Job titles containing CEO, CTO, or VP rank higher (100) than administrative titles (50).</li>
+        <li><strong>Size Fit (30%)</strong>: Matches standard targets (e.g. 51-200 employee size is a 100/100 match).</li>
+        <li><strong>Funding Fit (30%)</strong>: Series A/B startups represent high-growth accounts, getting a 100/100 rating.</li>
+      </ul>
+      <p>It then makes a real API call to the **OpenRouter Auto-Model Router** to generate a descriptive fit narrative paragraph summarizing the match factors.</p>
+    </div>
+
+    <div class="agent-box accent-border">
+      <div class="agent-header">
+        <span class="agent-name">4. Copy Agent</span>
+        <span class="agent-tag">OpenRouter LLM</span>
+      </div>
+      <p>The Copy Agent generates personalized emails. It formats a prompt containing the lead's parameters, company offer, and desired tone of voice, sending it to the OpenRouter completions endpoint:</p>
+      <pre><code>Prompt:
+"You are a B2B copywriter. Generate a personalized outreach message.
+Prospect: Lisa Chen, Director of Sales at Stripe (Fintech, 10,000+ employees, Series I).
+Offer: B2B sales automation.
+Tone: Professional.
+Focus on how this offer fits their growth objectives."</code></pre>
+      <p>This allows the LLM to write highly personalized content without relying on fixed templates.</p>
+    </div>
+
+    <!-- SECTION 6 -->
+    <h2 id="walkthrough">6. Walkthrough Example: Lisa Chen (Stripe)</h2>
+    <p>Let's map out exactly how a real record moves through the system during a demo run:</p>
+    <ol>
+      <li><strong>CSV Parsing</strong>: The CSV row for Lisa Chen is loaded. Because the parser has quote-preservation, <code>"San Francisco, CA"</code> is read as a single field. Lisa's email is successfully extracted as <code>lisa.chen@stripe.com</code> and her LinkedIn URL is loaded.</li>
+      <li><strong>Vector Scoring</strong>: The Scout Agent runs. It measures "Stripe - Fintech, San Francisco, CA" against your campaign audience segment "SaaS Companies". Cosine similarity returns a score of **80/100** (Qualified).</li>
+      <li><strong>Classification</strong>: The Research Agent maps Stripe's business description to the **Fintech** category.</li>
+      <li><strong>LLM Narrative</strong>: The Persona Agent calculates Lisa's weighted score:
+        <ul>
+          <li>Role Score: 100 (Director) × 0.4 = 40</li>
+          <li>Size Score: 50 (10000+ is large) × 0.3 = 15</li>
+          <li>Funding Score: 90 (Series I is late-stage) × 0.3 = 27</li>
+          <li><strong>Total Lead Score = 82/100</strong> (High Priority)</li>
+        </ul>
+        The agent calls OpenRouter to generate the narrative: <em>"Lisa Chen represents a high-priority opportunity at Stripe. Her role as Director of Sales aligns with enterprise pipeline automation needs, supported by Stripe's Series I funding."</em>
+      </li>
+      <li><strong>Copy Writing</strong>: The Copy Agent calls OpenRouter's <code>openrouter/auto</code> model, which returns a professional email custom-tailored to Stripe's $9.81B funding and scaling sales operations.</li>
+      <li><strong>Approval & Dispatch</strong>: When the user clicks **Approve**, the database updates. The Dispatch Agent verifies the email format is correct and runs a simulated SMTP request. It logs the delivery and moves the card to the **Contacted** CRM column.</li>
+    </ol>
+
+    <!-- SECTION 7 -->
+    <h2 id="codebase-map">7. Codebase Map & Key Files</h2>
+    <pre><code>C:\Users\Thredha\beacon\
+├── apps/
+│   └── web/
+│       ├── app/
+│       │   ├── (dashboard)/
+│       │   │   ├── leads/page.tsx          ◄ Leads panel (sequential loop triggers)
+│       │   │   ├── crm/page.tsx            ◄ CRM Kanban and details popup
+│       │   │   ├── approval/page.tsx       ◄ Approval view (CRM backfill handler)
+│       │   │   └── optimization/page.tsx   ◄ Optimizer page (funnel calculation)
+│       │   └── api/
+│       │       ├── import-leads/route.ts   ◄ CSV Parser (quote-escape fixed)
+│       │       └── orchestrate-lead/route.ts◄ Sequential lead orchestrator API
+│       ├── lib/
+│       │   ├── supabase/
+│       │   │   └── mock-client.ts          ◄ Mock Supabase client & listener engine
+│       │   └── services/
+│       │       └── platform-service.ts     ◄ Shared database handlers
+│       └── next.config.ts                  ◄ Webpack build configurations
+└── services/
+    ├── agent-scout/index.ts                ◄ Scout Agent logic (transformers)
+    ├── agent-research/index.ts             ◄ Research Agent sector classification
+    ├── agent-persona/index.ts              ◄ Persona Agent (OpenRouter API)
+    ├── agent-copy/index.ts                 ◄ Copy Agent (OpenRouter API)
+    └── agent-dispatch/index.ts             ◄ Dispatch Agent SMTP and LinkedIn mock
+</code></pre>
+
+    <!-- SECTION 8 -->
+    <h2 id="troubleshooting">8. Bug Fixes & Architecture Guardrails</h2>
+    <p>To ensure a production-ready demo, we resolved several critical database and execution issues:</p>
+    
+    <h3>1. Parallel Write Collisions on Mock Database</h3>
+    <p><strong>Problem</strong>: Because the mock database is stored in a single JSON file, multiple concurrent API requests to <code>/api/orchestrate-lead</code> read and write to the file at the same time. This caused race conditions where status updates were overwritten, leaving leads stuck in <code>NEW</code>.</p>
+    <p><strong>Fix</strong>: Refactored the import loop in <code>leads/page.tsx</code> to use sequential <code>await</code> calls. Each lead now processes and completes its database updates before the next one starts, ensuring 100% data integrity.</p>
+
+    <h3>2. Quote-Stripping in CSV Parser</h3>
+    <p><strong>Problem</strong>: The CSV parser stripped double quotes before splitting columns. This caused fields with commas like <code>"San Francisco, CA"</code> to split into separate columns, shifting subsequent values. As a result, emails and LinkedIn URLs were mapped to the wrong columns, causing dispatch failures.</p>
+    <p><strong>Fix</strong>: Updated the line parser in <code>import-leads/route.ts</code> to preserve double quotes, allowing the column splitter to correctly identify escaped commas and map data to the correct fields.</p>
+
+    <h3>3. Realtime Listener Memory Leaks</h3>
+    <p><strong>Problem</strong>: Frequent hot-reloads of Next.js pages created duplicate event listeners, triggering multiple parallel dispatch runs for a single approved message.</p>
+    <p><strong>Fix</strong>: Added clean-up hooks (<code>removeChannel</code>, <code>off</code>, and <code>unsubscribe</code>) to the mock client so old channel listeners are garbage-collected on component re-mounts.</p>
+
+    <div class="instruction-box">
+      <h3>📄 How to Print/Save as PDF</h3>
+      <ol>
+        <li>Double-click the file <code>C:\Users\Thredha\beacon\project_bible.html</code> in your explorer to open it in Chrome or Edge.</li>
+        <li>Press <strong>Ctrl + P</strong>.</li>
+        <li>Select <strong>Save as PDF</strong> as the Destination.</li>
+        <li>Ensure <strong>Background graphics</strong> is checked under More Settings.</li>
+        <li>Click <strong>Save</strong> to generate your offline PDF handbook.</li>
+      </ol>
+    </div>
+  </div>
+
+</body>
+</html>

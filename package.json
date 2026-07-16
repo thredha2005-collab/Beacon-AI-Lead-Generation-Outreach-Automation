@@ -1,0 +1,45 @@
+{
+  "name": "beacon-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "services/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspaces --if-present",
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md}\"",
+    "prepare": "husky",
+    "test:pipeline": "ts-node -O \"{\\\"module\\\":\\\"commonjs\\\"}\" services/test-harness/run-pipeline.ts",
+    "test:pipeline:upload": "ts-node -O \"{\\\"module\\\":\\\"commonjs\\\"}\" services/test-harness/run-pipeline.ts --file services/test-harness/sample-data/sample-leads.csv",
+    "test:copy": "ts-node -O \"{\\\"module\\\":\\\"commonjs\\\",\\\"lib\\\":[\\\"dom\\\",\\\"esnext\\\"]}\" services/agent-copy/test-harness.ts",
+    "test:dispatch": "ts-node -O \"{\\\"module\\\":\\\"commonjs\\\",\\\"lib\\\":[\\\"dom\\\",\\\"esnext\\\"]}\" services/agent-dispatch/test-harness.ts",
+    "test:optimizer": "ts-node -O \"{\\\"module\\\":\\\"commonjs\\\",\\\"lib\\\":[\\\"dom\\\",\\\"esnext\\\"]}\" services/agent-optimizer/test-harness.ts",
+    "test:backend": "ts-node -O \"{\\\"module\\\":\\\"commonjs\\\",\\\"lib\\\":[\\\"dom\\\",\\\"esnext\\\"]}\" services/test-harness/run-backend-pipeline.ts",
+    "test:backend:upload": "ts-node -O \"{\\\"module\\\":\\\"commonjs\\\",\\\"lib\\\":[\\\"dom\\\",\\\"esnext\\\"]}\" services/test-harness/run-backend-pipeline.ts --file services/test-harness/sample-data/sample-leads.csv",
+    "test:rls": "ts-node -O \"{\\\"module\\\":\\\"commonjs\\\",\\\"lib\\\":[\\\"dom\\\",\\\"esnext\\\"]}\" services/test-harness/test-rls.ts",
+    "listen:realtime": "ts-node -O \"{\\\"module\\\":\\\"commonjs\\\",\\\"lib\\\":[\\\"dom\\\",\\\"esnext\\\"]}\" services/test-harness/realtime-listener.ts"
+  },
+  "devDependencies": {
+    "@xenova/transformers": "^2.17.2",
+    "cli-table3": "^0.6.5",
+    "husky": "^9.0.11",
+    "lint-staged": "^15.2.2",
+    "prettier": "^3.2.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  },
+  "lint-staged": {
+    "*.{js,jsx,ts,tsx}": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.{json,md,css}": [
+      "prettier --write"
+    ]
+  }
+}

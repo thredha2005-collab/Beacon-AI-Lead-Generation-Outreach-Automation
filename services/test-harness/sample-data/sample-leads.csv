@@ -1,0 +1,11 @@
+name,job_title,company_name,industry,location,company_size,description,email,phone,linkedin_url,funding_stage
+Alice Vance,CEO,Vance Refrigeration,Logistics,"Scranton, PA",10-50,Vance Refrigeration sells cooling systems and custom corporate logistics services.,alice@vancerefrigeration.com,+1-555-0101,https://linkedin.com/in/alice-vance,Seed
+Bob Miller,VP of Sales,Paperless Inc,SaaS,"San Francisco, CA",51-200,Paperless Inc is a cloud platform for digital signature and document workflow automation.,bob@paperless.com,+1-555-0102,https://linkedin.com/in/bob-miller,Series A
+Charlie Green,CTO,SecureDev,Cybersecurity,"Austin, TX",201-500,SecureDev offers AI-powered continuous security vulnerability scanning for codebases.,charlie@securedev.io,+1-555-0103,https://linkedin.com/in/charlie-green,Series B
+David Sterling,Director of Product,MedFlow,Biotech,"Boston, MA",51-200,MedFlow builds clinical trial data extraction and medical workflow SaaS.,david@medflow.com,+1-555-0104,https://linkedin.com/in/david-sterling,Series A
+Eva Lin,Head of Growth,Fintechly,Fintech,"New York, NY",51-200,Fintechly offers payment processing gateways and micro-lending API integrations.,eva@fintechly.com,+1-555-0105,https://linkedin.com/in/eva-lin,Series B
+Frank Miller,Marketing Manager,EduVerse,Education,"Seattle, WA",1000+,EduVerse is a giant digital publishing and online education university platform.,frank@eduverse.org,+1-555-0106,https://linkedin.com/in/frank-miller,Series C
+Grace Hopper,CEO,DevTool Co,Developer Tools,"Boston, MA",10-50,DevTool Co creates IDE plugins and CI/CD debugger systems for senior coders.,grace@devtool.co,+1-555-0107,https://linkedin.com/in/grace-hopper,Bootstrapped
+Hank Hill,Sales Representative,Propane King,Logistics,"Dallas, TX",10-50,Propane King sells gas utility software systems and propane logistics.,hank@propaneking.com,+1-555-0108,https://linkedin.com/in/hank-hill,Seed
+Irene Adler,Operations Director,Adler Consulting,Other,"London, UK",10-50,Adler Consulting provides premium international business advisory services.,irene@adler.co.uk,+1-555-0109,https://linkedin.com/in/irene-adler,Bootstrapped
+Jack Ryan,VP of Engineering,GlobalSafe,Cybersecurity,"Washington, DC",501-1000,GlobalSafe is a threat intelligence agency offering cybersecurity feeds.,jack@globalsafe.gov,+1-555-0110,https://linkedin.com/in/jack-ryan,Series C
